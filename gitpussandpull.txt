@@ -1,0 +1,27 @@
+
+
+  --(step-1)= git --version  
+
+
+
+ --(step-2)= git config --global user.name "ansumandash67785-cloud"     
+
+
+ --(step-3)=git config --global user.email "ansumandash67785@gmial.com"   
+
+ --(step-4 path your copy)= cd /d "C:\Users\USER\Desktop\pratice python"           
+
+ --(step-5)= git init          
+
+
+ --(step-6)=git add .           
+
+  --(step-7)=git status        
+
+  --(step-8)=git commit -m "newtextfile"      
+
+--(step-9)=git branch -m main            
+
+--(step10)=git remote add origin https://github.com/ansumandash67785-cloud/ansu.py.git  
+
+ --(step-11)=git push -u origin main     
